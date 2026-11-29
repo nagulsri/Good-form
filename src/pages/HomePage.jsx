@@ -376,7 +376,7 @@ export default function HomePage() {
       <section className="hero" id="top" ref={heroRef}>
         <div className="hero-fallback" />
         <motion.video className="hero-video" autoPlay muted loop playsInline preload="metadata" poster={img(heroImage, 1800)} style={{ y: reduceMotion ? 0 : heroParallax, scale: reduceMotion ? 1.05 : heroScale, opacity: reduceMotion ? 1 : heroOpacity }} aria-hidden="true">
-          <source src="/hero.mp4" type="video/mp4" />
+          <source src={`${import.meta.env.BASE_URL}hero.mp4`} type="video/mp4" />
         </motion.video>
         <div className="hero-overlay" />
         <div className="hero-content">
